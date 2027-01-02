@@ -17,7 +17,7 @@ window.SITE = {
     { id: 'formeltrainer', titel: 'Formel-Trainer', text: 'Rechnen mit Zufallswerten und Lösungsweg', href: 'formel-trainer.html' },
     { id: 'fachwort', titel: 'Fachwort-Trainer', text: 'Vokabelkasten mit fünf Fächern', href: 'fachwort-trainer.html' },
     { id: 'checkliste', titel: 'Checkliste', text: 'Bin ich fit für Test und Klassenarbeit?', href: 'checkliste.html' },
-    { id: 'test', titel: 'Test-Training', text: 'Beispielaufgaben für Test und Klassenarbeit', href: 'test-training/kurztest.html' }
+    { id: 'test', titel: 'Fit für die Lernkontrolle', text: 'Beispielaufgaben für Test und Klassenarbeit', href: 'test-training/kurztest.html' }
   ],
   bereiche: [
     { id: 'atom', phase: 1, ds: 'DS 1', titel: 'Atom & Leiter',

@@ -21,7 +21,7 @@ window.CHECKLISTEN.kurztest = {
   tipps: [
     'Zeichne die Getränkedose und das Papierschiff im Modell aus dem Gedächtnis und vergleiche mit 04D.',
     'Erkläre jemandem den Unterschied zwischen Influenz und Polarisation in zwei Sätzen.',
-    'Bearbeite die Beispielaufgaben im Test-Training und vergleiche mit den Lösungen.'
+    'Bearbeite die Beispielaufgaben in „Fit für die Lernkontrolle“ und vergleiche mit den Lösungen.'
   ]
 };
 window.CHECKLISTEN.klassenarbeit = {
@@ -50,6 +50,6 @@ window.CHECKLISTEN.klassenarbeit = {
   tipps: [
     'Lies die Merkkästen deiner Arbeitsblätter noch einmal und erkläre die Begriffe aus der Mindmap 07C.',
     'Zeichne Atom, Leiter, geladenen Ballon und Getränkedose im Modell aus dem Gedächtnis.',
-    'Bearbeite das Übungsblatt 07D und die Beispielaufgaben im Test-Training.'
+    'Bearbeite das Übungsblatt 07D und die Beispielaufgaben in „Fit für die Lernkontrolle“.'
   ]
 };
